@@ -21,12 +21,10 @@ Open [http://localhost:5173/](http://localhost:5173/). Vite prints the local URL
 
 ## Deploy to Netlify
 
-1. Push the project to a Git provider or use Netlify's manual deploy flow.
-2. In Netlify, set the **Base directory** to `leave-preview`.
+1. In Netlify, import `dhrumilbhojani/leave-management-demo` from GitHub.
+2. Leave the **Base directory** blank; this repository contains only the Vite app at its root.
 3. Set the **Build command** to `npm run build`.
 4. Set the **Publish directory** to `dist`.
 5. Deploy. Netlify will provide a public HTTPS URL for the demo.
-
-If deploying directly from the `leave-preview` folder, leave the base directory blank and use the same build and publish settings.
 
 Each visitor's data remains in that visitor's browser and is not shared with other users. For the future SharePoint implementation, connect the application to the `LeaveApplications` list through the SPFx solution and a real authenticated SharePoint data service; this preview intentionally includes no SharePoint API or authentication code.
